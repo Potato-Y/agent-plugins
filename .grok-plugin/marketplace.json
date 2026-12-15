@@ -1,0 +1,21 @@
+{
+  "name": "agent-plugins",
+  "description": "Cross-agent plugin marketplace for Codex, Claude Code, Antigravity, Grok Build, and Cursor.",
+  "owner": {
+    "name": "Potato-Y"
+  },
+  "plugins": [
+    {
+      "name": "cursor-team-kit",
+      "description": "Internal engineering team workflows for CI, code review, shipping, local automation, verification, and deslop.",
+      "category": "developer-tools",
+      "source": "./plugins/cursor-team-kit"
+    },
+    {
+      "name": "pstack",
+      "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+      "category": "developer-tools",
+      "source": "./plugins/pstack"
+    }
+  ]
+}
